@@ -1,0 +1,3 @@
+{"name":"sky","class":"SimGroup","persistentId":"0b9bcfa8-5f80-4325-aee7-efdadeb80ba4","__parent":"level_object"}
+{"name":"terrain","class":"SimGroup","persistentId":"0079db35-bc7b-4e8c-98fe-d84ea061eb98","__parent":"level_object"}
+{"name":"vegetation","class":"SimGroup","persistentId":"322a07e8-f744-430f-80e1-627b26709d37","__parent":"level_object"}

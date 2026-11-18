@@ -1,0 +1,37 @@
+{
+  "bake": {
+    "name": "bake",
+    "mapTo": "bake",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ],
+        "specular": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "diffuseColor": null,
+        "specular": null
+      },
+      {
+        "diffuseColor": null,
+        "specular": null
+      },
+      {
+        "diffuseColor": null,
+        "specular": null
+      }
+    ],
+    "doubleSided": true,
+    "translucentBlendOp": "None"
+  }
+}

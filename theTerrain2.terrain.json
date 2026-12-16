@@ -1,0 +1,28 @@
+{
+  "binaryFormat": "version(char), size(unsigned int), heightMap(heightMapSize * heightMapItemSize), layerMap(layerMapSize * layerMapItemSize), layerTextureMap(layerMapSize * layerMapItemSize), materialNames",
+  "datafile": "/levels/inmetro/theTerrain2.ter",
+  "heightMapItemSize": 2,
+  "heightMapSize": 4194304,
+  "heightmapImage": "/levels/inmetro/theTerrain2.terrainheightmap.png",
+  "layerMapItemSize": 1,
+  "layerMapSize": 4194304,
+  "materials": [
+    "Grass_east_coast_usa",
+    "groundmodel_asphalt1_east_coast_usa",
+    "Dirt_east_coast_usa",
+    "Forest_east_coast_usa",
+    "Grass2_east_coast_usa",
+    "Grass3_east_coast_usa",
+    "Grass4_east_coast_usa",
+    "Mud_east_coast_usa",
+    "ROCK_east_coast_usa",
+    "RockyDirt_east_coast_usa",
+    "asphalt_east_coast_usa",
+    "asphalt2_east_coast_usa",
+    "dirt_grass_east_coast_usa",
+    "forest_floor_east_coast_usa",
+    "rocks_large_east_coast_usa"
+  ],
+  "size": 2048,
+  "version": 9
+}
